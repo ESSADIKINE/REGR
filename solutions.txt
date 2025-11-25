@@ -1,0 +1,35 @@
+--- Challenge 1 ---
+Q1: Predictors=16, Categorical=['Location', 'Soil_type', 'Crop_type']
+Q2: Independent vars=29
+Q3: 3rd highest correlation (excluding self) is Pollution_level with value 0.2857609646210543
+Q5: Significant vars (p<0.05): ['const', 'Latitude', 'Longitude', 'pH', 'Pollution_level', 'Plot_size', 'Annual_yield', 'Location_Rural_Kilimani', 'Location_Rural_Sokoto', 'Soil_type_Peaty', 'Soil_type_Rocky', 'Soil_type_Sandy', 'Soil_type_Silt', 'Soil_type_Volcanic', 'Crop_type_cassava', 'Crop_type_maize', 'Crop_type_potato', 'Crop_type_rice', 'Crop_type_tea', 'Crop_type_wheat']
+
+--- Challenge 2 ---
+Q6: Correlations:
+Plot_size vs Crop_type_tea: 9.986874953490274e-05
+Pollution_level vs Soil_type_Rocky: 0.012915216253655536
+Crop_type_cassava vs Soil_type_Sandy: -0.005827353678890537
+Min_temperature_C vs Elevation: 0.9564181399438542
+Q7: F-statistic: 623.8285565969917, Prob(F-statistic): 0.0
+Q8: Full AIC: -16658.370204197752, Reduced AIC: -11663.580081286455
+Q8: Full Adj. R2: 0.7551987207081998, Reduced Adj. R2: 0.4055973258123644
+
+--- Challenge 3 ---
+Q11: Created Temperature_Range
+Q15: Ridge coefs: [-0.13661379  0.10262221 -0.07348657]
+
+--- Challenge 4 ---
+Q16: Number of features: 29
+Q16: Number of input values: 29
+Q16: Prediction: 0.48494414306304917
+Q17: RMSE: 0.08805783663217344
+Q20: RMSE (depth=5): 0.06332974532698206, Improved? True
+
+--- Challenge 6 ---
+Q26: R2: 0.9589261166103648, MSE: 0.0005473270017742814
+Q27: MSE 150: 0.000495051964407638, MSE 200: 0.0004942285496663156
+Q29: Top 3 features:
+Rainfall         0.203237
+Crop_type_tea    0.182603
+Latitude         0.153887
+dtype: float64
